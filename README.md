@@ -1,26 +1,27 @@
-# Shinzaku (影)
+# SHINZAKU
 
-**Projeto autoral de jogo 3D | Soulslike | Fantasia oriental**
+**Original 3D game | Soulslike | Eastern dark fantasy | MC Studios**
 
-Shinzaku é um projeto de jogo para PC, ambientado em um universo de fantasia sombria inspirado no Japão feudal. A proposta é desenvolver uma experiência de exploração, combate e narrativa com identidade própria.
+SHINZAKU is an original PC game by MC Studios, set in a dark fantasy world inspired by feudal Japan. The project aims to deliver an exploration, combat and narrative experience with a distinctive identity.
 
-## Visão do projeto
+## Project vision
 
-- Combate de ação em terceira pessoa.
-- Exploração em um mundo de fantasia oriental.
-- Direção artística anime semirrealista e atmosfera sombria.
-- Desenvolvimento planejado na Unreal Engine 5.
+- Third-person action combat.
+- Exploration in an Eastern-inspired dark fantasy world.
+- Semi-realistic anime art direction and a dark atmosphere.
+- Development planned in Unreal Engine 5.
 
-## Estado atual
+## Development status
 
-Fase inicial de planejamento e preparação do ambiente. Este repositório público funciona como apresentação e diário de desenvolvimento; ainda não contém o código-fonte do jogo nem uma versão jogável.
+SHINZAKU is in early development, with Git and Git LFS configured for version control. This public repository serves as a project showcase and development journal; it does not yet provide the game's source code or a playable build.
 
-## Próximos marcos
+## Roadmap
 
-- [ ] Configurar Unreal Engine, Git e ambiente de trabalho.
-- [ ] Construir um protótipo de movimentação e câmera.
-- [ ] Prototipar combate, defesa e esquiva.
-- [ ] Criar uma área de teste para validar as mecânicas.
-- [ ] Documentar resultados e iterar.
+- [x] Configure Git and Git LFS for version control.
+- [ ] Set up Unreal Engine and complete the development environment.
+- [ ] Build a movement and camera prototype.
+- [ ] Prototype combat, defense and dodging.
+- [ ] Create a test area to validate gameplay mechanics.
+- [ ] Document results and iterate.
 
-**Projeto em desenvolvimento por Marcus Cavalcante.**
+**Developed by Marcus Cavalcante, founder of MC Studios.**
