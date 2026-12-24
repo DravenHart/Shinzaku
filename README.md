@@ -2,7 +2,7 @@
 
 **Projeto autoral de jogo 3D | Soulslike | Fantasia oriental**
 
-KAGE é um projeto de jogo para PC, ambientado em um universo de fantasia sombria inspirado no Japão feudal. A proposta é desenvolver uma experiência de exploração, combate e narrativa com identidade própria.
+Shinzaku é um projeto de jogo para PC, ambientado em um universo de fantasia sombria inspirado no Japão feudal. A proposta é desenvolver uma experiência de exploração, combate e narrativa com identidade própria.
 
 ## Visão do projeto
 
