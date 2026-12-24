@@ -1,4 +1,4 @@
-# KAGE (影)
+# Shinzaku (影)
 
 **Projeto autoral de jogo 3D | Soulslike | Fantasia oriental**
 
